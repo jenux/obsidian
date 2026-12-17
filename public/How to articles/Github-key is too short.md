@@ -1,3 +1,8 @@
+---
+tags:
+  - git
+  - ssh
+---
 
 github 添加key提示: Key is too short. GitHub recommends using ssh-keygen to generate a RSA key of at least 3072 bits.
 
